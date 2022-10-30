@@ -4,7 +4,7 @@ Examples:
 
 Radius based on media query:
 
-```
+```javascript
 import Circle from '@tobidemski/circlejs';
 
 let circle = new Circle('.example-circle', { startAngle: 'top', clockwise: false, center: null, radius: getRadius, enableRotation: false });
