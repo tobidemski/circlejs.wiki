@@ -16,6 +16,7 @@ default: 200
 You can set the initial radius for an circle item.
 
 This parameter accept an function, number or string (should be a number).
+
 If you provide a function the first parameter will be a list of the current items.
 
 ## startAngle
