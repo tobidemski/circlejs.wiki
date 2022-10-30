@@ -37,6 +37,7 @@ Pauses the current rotation and the current position
 Adds an handler to a specfic event (see [Events](events))
 
 Example:
+
 `circle.on('rotated.360', function () {
   console.log('rotated 360');
 });`
