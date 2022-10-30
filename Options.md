@@ -12,6 +12,7 @@ If you want to use different classes for the component you can specify the follo
 
 ## radius
 You can set the initial radius. (default: 200)
+
 This parameter accept an function, number or string (should be a number)
 If you provide a function the first parameter will be a list of the current items.
 
@@ -30,6 +31,7 @@ If the rotation should be clockwise or counter clockwise
 
 ## center
 default: null
+
 Supported values: null, center, full-center
 If the circle html should be left aligned, centered or full centered
 null: left aligned
