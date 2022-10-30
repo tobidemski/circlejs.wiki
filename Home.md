@@ -26,6 +26,6 @@ import Circle from '@tobidemski/circlejs';
 let circle = new Circle('.example-circle', { startAngle: getAngle });
 
 function getAngle(items) {
-  return items.length == 4 ? 'top-left' : 0;
+  return items.length == 4 ? 'top-left' : 180;
 }
 ```
