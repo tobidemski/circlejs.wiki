@@ -38,7 +38,7 @@ Supported values: null, center, full-center
 If the circle html should be left aligned, centered or full centered
 
 null: left aligned
-center: centered the circle itself with margin-left/right
+center: centered the circle itself with margin-left/right  
 full-center: full width of the available window and calculates the position based on the available space
 
 ## enableRotation
