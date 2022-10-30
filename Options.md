@@ -14,9 +14,7 @@ If you want to use different classes for the component you can specify the follo
 default: 200
 
 You can set the initial radius for an circle item.
-
 This parameter accept an function, number or string (should be a number).
-
 If you provide a function the first parameter will be a list of the current items.
 
 ## startAngle
@@ -38,6 +36,7 @@ default: null
 
 Supported values: null, center, full-center
 If the circle html should be left aligned, centered or full centered
+
 null: left aligned
 center: centered the circle itself with margin-left/right
 full-center: full width of the available window and calculates the position based on the available space
