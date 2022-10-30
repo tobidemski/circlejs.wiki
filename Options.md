@@ -34,10 +34,10 @@ If the rotation should be clockwise or counter clockwise
 ## center
 default: null
 
-Supported values: null, center, full-center
+Supported values: null, center, full-center  
 If the circle html should be left aligned, centered or full centered
 
-null: left aligned
+null: left aligned  
 center: centered the circle itself with margin-left/right  
 full-center: full width of the available window and calculates the position based on the available space
 
