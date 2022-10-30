@@ -20,7 +20,7 @@ Is called when a new item was added.
 Is called when an existing item was removed.
 
 ## reset
-Reset events are called when the settings are reseted. (see reset method)
+Reset events are called when the settings are reseted. (see [reset method](Methods#reset))
 
 ### reset.started
 Is called when an the reset started.
