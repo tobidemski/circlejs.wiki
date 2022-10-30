@@ -8,6 +8,8 @@ If you want to use different classes for the component you can specify the follo
 - connections: (default: circle__connections)
 - background: (default: circle__background)
 
+⚠️ If you change the default classes the core styling does not work anymore.
+
 ## radius
 You can set the initial radius. (default: 200)
 This parameter accept an function, number or string (should be a number)
