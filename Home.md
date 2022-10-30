@@ -14,5 +14,4 @@ function getRadius(items) {
   }
 
   return 230;
-}
-`
+}`
