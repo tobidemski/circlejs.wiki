@@ -1,6 +1,6 @@
 Welcome to the circlejs wiki!
 
-# Examples:
+# Examples
 
 **Radius based on media query**
 
