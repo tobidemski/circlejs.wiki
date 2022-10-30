@@ -15,6 +15,9 @@ Item events are called when something happens with items.
 
 ### item.added
 Is called when a new item was added.
+Parameters: object
+1. object.item = Contains the new added item
+2. object.length = Contains the new circle items length
 
 ### item.deleted
 Is called when an existing item was removed.
