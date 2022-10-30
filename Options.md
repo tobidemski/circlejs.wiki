@@ -46,7 +46,7 @@ default: false
 If the rotation should be enabled
 
 ## rotationDuration
-default: 3000 (3 seconds)
+default: 3000 _(3 seconds)_
 
 Rotation duration in milliseconds for a full circle of an item
 
