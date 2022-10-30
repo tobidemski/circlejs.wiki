@@ -22,7 +22,7 @@ If you provide a function the first parameter will be a list of the current item
 default: `function (items) { return items.length == 4 ? 'top-left' : 'top'; }`
 
 You can set the initial angle for the first circle item.
-This parameter accept a function, number or string
+This parameter accept a function, number or string.
 If you provide a function the first parameter will be a list of the current items.
 Supported string values: top, top-left, top-right, right, left, bottom, bottom-left, bottom-right
 
