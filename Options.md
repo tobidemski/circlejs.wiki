@@ -11,7 +11,9 @@ If you want to use different classes for the component you can specify the follo
 ⚠️ _If you change the default classes the core styling does not work anymore._
 
 ## radius
-You can set the initial radius. (default: 200)
+default: 200
+
+You can set the initial radius for an circle item.
 
 This parameter accept an function, number or string (should be a number)
 If you provide a function the first parameter will be a list of the current items.
