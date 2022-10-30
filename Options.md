@@ -46,7 +46,9 @@ default: false
 If the rotation should be enabled
 
 ## rotationDuration
-Rotation duration in seconds for a full circle of an item
+default: 3000 (3 seconds)
+
+Rotation duration in milliseconds for a full circle of an item
 
 ## includeItemSizeInBackground
 default: false
